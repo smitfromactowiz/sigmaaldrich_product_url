@@ -1,0 +1,2443 @@
+[
+    {
+        "title": "Products",
+        "items": [
+            {
+                "title": "Analytical Chemistry",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry",
+                "childs": [
+                    {
+                        "title": "Analytical Chromatography",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography",
+                        "childs": [
+                            {
+                                "title": "Analytical Syringes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/analytical-syringes"
+                            },
+                            {
+                                "title": "Analytical Vials",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/analytical-vials"
+                            },
+                            {
+                                "title": "Carbon Adsorbents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/carbon-adsorbents"
+                            },
+                            {
+                                "title": "Chromatography Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/chromatography-standards"
+                            },
+                            {
+                                "title": "GC Columns, Accessories & Adsorbents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/gc-columns-accessories-and-adsorbents"
+                            },
+                            {
+                                "title": "HPLC Buffers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/hplc-buffers"
+                            },
+                            {
+                                "title": "HPLC Columns",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/hplc-columns"
+                            },
+                            {
+                                "title": "LPLC Media & Accessories",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/lplc-media-and-accessories"
+                            },
+                            {
+                                "title": "Purge Traps",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-sample-preparation/purge-traps"
+                            },
+                            {
+                                "title": "Solvents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/solvents"
+                            },
+                            {
+                                "title": "TLC Plates & Adsorbents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/tlc-plates-and-adsorbants"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Analytical Reagents",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-reagents",
+                        "childs": [
+                            {
+                                "title": "Acids",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/acids"
+                            },
+                            {
+                                "title": "Analytical Syringes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/analytical-syringes"
+                            },
+                            {
+                                "title": "Analytical Vials",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/analytical-vials"
+                            },
+                            {
+                                "title": "Caustic Alkalis & Bases",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/caustic-alkalis-and-bases"
+                            },
+                            {
+                                "title": "Chromatography & Spectroscopy Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-reagents/chromatography-spectroscopy-reagents"
+                            },
+                            {
+                                "title": "Colorimetric & Titrimetric Test Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/colorimetric-and-titrimetric-test-kits"
+                            },
+                            {
+                                "title": "Indicators",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-reagents/indicators"
+                            },
+                            {
+                                "title": "Karl Fischer Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-reagents/karl-fischer-reagents"
+                            },
+                            {
+                                "title": "Karl Fischer Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/karl-fischer-standards"
+                            },
+                            {
+                                "title": "Metals",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/metals"
+                            },
+                            {
+                                "title": "pH Test Strips, pH Papers, Readers & Accessories",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/ph-test-strips-paper-readers-and-accessories"
+                            },
+                            {
+                                "title": "Salts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/salts"
+                            },
+                            {
+                                "title": "Solvents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/solvents"
+                            },
+                            {
+                                "title": "Spectroquant Photometry Instruments, Kits, & Accessories",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/photometry-instruments-kits-and-accessories"
+                            },
+                            {
+                                "title": "Test Strips, Papers & Readers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/test-strips-papers-and-readers"
+                            },
+                            {
+                                "title": "Titration Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-reagents/titration-reagents"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Analytical Sample Preparation",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-sample-preparation",
+                        "childs": [
+                            {
+                                "title": "Air Monitoring Devices & Tubes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-sample-preparation/air-monitoring-devices-and-tubes"
+                            },
+                            {
+                                "title": "Laboratory Filter Holders",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-holders"
+                            },
+                            {
+                                "title": "Millipore<sup>\u00ae</sup> Lab Filter Membranes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-membranes/millipore-filter-membranes"
+                            },
+                            {
+                                "title": "Millex<sup>\u00ae</sup> Syringe Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-syringe-filters/millex-syringe-filters"
+                            },
+                            {
+                                "title": "Purge Traps",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-sample-preparation/purge-traps"
+                            },
+                            {
+                                "title": "Solid Phase Extraction (SPE) & QuEChERS",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-sample-preparation/spe-and-quechers"
+                            },
+                            {
+                                "title": "Solid Phase Micro-Extraction (SPME)",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-sample-preparation/spme-fibers-and-accessories"
+                            },
+                            {
+                                "title": "Supported Liquid Extraction (SLE) Columns, Resins & Accessories",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-sample-preparation/sle-columns-resins-and-accessories"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Lab Safety",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety",
+                        "childs": [
+                            {
+                                "title": "Labware Detergents & Cleaners",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety/cleaning-detergents"
+                            },
+                            {
+                                "title": "Safe Handling",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety/safe-handling"
+                            },
+                            {
+                                "title": "Safety Accessories",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety/safety-accessories"
+                            },
+                            {
+                                "title": "Spillage Absorption",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety/spillage-absorption"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Photometry & Rapid Chemical Testing",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing",
+                        "childs": [
+                            {
+                                "title": "Colorimetric & Titrimetric Test Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/colorimetric-and-titrimetric-test-kits"
+                            },
+                            {
+                                "title": "pH Test Strips, pH Papers, Readers & Accessories",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/ph-test-strips-paper-readers-and-accessories"
+                            },
+                            {
+                                "title": "Photometry Instruments, Test Kits & Accessories",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/photometry-instruments-kits-and-accessories"
+                            },
+                            {
+                                "title": "Test Strips, Papers & Readers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/test-strips-papers-and-readers"
+                            },
+                            {
+                                "title": "Turbidimetric Analysis",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/photometry-and-rapid-chemical-testing/turbiquant-turbidimetric-analysis"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Reference Materials",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials",
+                        "childs": [
+                            {
+                                "title": "Amino Acid, Peptide & Protein Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/amino-acid-peptide-and-protein-standards"
+                            },
+                            {
+                                "title": "Biomarker & Metabolite Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/biomarker-and-metabolite-standards"
+                            },
+                            {
+                                "title": "Cannabis Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/cannabis-standards"
+                            },
+                            {
+                                "title": "Carbohydrate Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/carbohydrate-standards"
+                            },
+                            {
+                                "title": "Certified Reference Materials",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/certified-reference-materials"
+                            },
+                            {
+                                "title": "Chromatography Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/chromatography-standards"
+                            },
+                            {
+                                "title": "Food Additive Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/food-additive-standards"
+                            },
+                            {
+                                "title": "Food & Cosmetic Component Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/food-and-cosmetic-component-standards"
+                            },
+                            {
+                                "title": "ICP & AAS Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/icp-and-aas-standards"
+                            },
+                            {
+                                "title": "Inorganic Elemental Impurity Mix Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/inorganic-elemental-impurity-mix-standards"
+                            },
+                            {
+                                "title": "Ion Chromatography Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/ion-chromatography-standards"
+                            },
+                            {
+                                "title": "Karl Fischer Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/karl-fischer-standards"
+                            },
+                            {
+                                "title": "Lipid Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/lipid-standards"
+                            },
+                            {
+                                "title": "Matrix Materials Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/matrix-materials-standards"
+                            },
+                            {
+                                "title": "Microbiology Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/microbiology-standards"
+                            },
+                            {
+                                "title": "Organic Pollutant Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/organic-pollutant-standards"
+                            },
+                            {
+                                "title": "Pesticide Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/pesticide-standards"
+                            },
+                            {
+                                "title": "Petrochemical Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/petrochemical-standards"
+                            },
+                            {
+                                "title": "Pharma Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/pharma-secondary-standards"
+                            },
+                            {
+                                "title": "Pharmaceuticals, Illicit Drugs & Diagnostic Biomarkers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/pharmaceuticals-illicit-drugs-and-diagnostic-biomarkers"
+                            },
+                            {
+                                "title": "Pharmacopeia & Metrological Institutes Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/pharmacopeia-and-metrological-institutes-standards"
+                            },
+                            {
+                                "title": "Physical & Chemical Properties Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/physical-property-standards"
+                            },
+                            {
+                                "title": "Phytochemical Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/phytochemical-standards"
+                            },
+                            {
+                                "title": "Vitamin Standards",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/vitamin-standards"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Cell Culture & Analysis",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis",
+                "childs": [
+                    {
+                        "title": "3D Cell Culture",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/3d-cell-culture",
+                        "childs": [
+                            {
+                                "title": "Hydrogels",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/3d-cell-culture/hydrogels"
+                            },
+                            {
+                                "title": "Organoids",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/3d-cell-culture/organoids"
+                            },
+                            {
+                                "title": "Scaffolds",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/3d-cell-culture/scaffolds"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Animal Component Free Cell Culture Reagents",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/animal-component-free-cell-culture-reagents",
+                        "childs": []
+                    },
+                    {
+                        "title": "Cell Analysis",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-analysis",
+                        "childs": [
+                            {
+                                "title": "Cell Counting Equipment",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-analysis/cell-counting-equipment"
+                            },
+                            {
+                                "title": "Cell Health Analysis",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-analysis/cell-health-analysis"
+                            },
+                            {
+                                "title": "Cell Imaging Instruments",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-analysis/cell-imaging-instruments"
+                            },
+                            {
+                                "title": "Cell Isolation Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-analysis/cell-isolation-kits"
+                            },
+                            {
+                                "title": "Cell Migration & Invasion Assays",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-analysis/cell-migration-and-invasion-assays"
+                            },
+                            {
+                                "title": "Live Cell Imaging Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-analysis/live-cell-imaging-reagents"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Cell Culture Media & Buffers",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-media-and-buffers",
+                        "childs": [
+                            {
+                                "title": "Bioprocessing Cell Culture Media",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture/bioprocessing-cell-culture-media"
+                            },
+                            {
+                                "title": "Bioprocessing Liquid Cell Culture Media & Buffers ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/liquid-cell-culture-media-buffers"
+                            },
+                            {
+                                "title": "Classical Media & Buffers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-media-and-buffers/classical-media-and-buffers"
+                            },
+                            {
+                                "title": "Custom GMP Cell Culture Media ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/services/custom-products/custom-gmp-cell-culture-products"
+                            },
+                            {
+                                "title": "Plant Culture Media",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-media-and-buffers/plant-culture-media"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Cell Culture Supplements & Reagents",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents",
+                        "childs": [
+                            {
+                                "title": "Albumins & Transport Proteins",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/albumins-and-transport-proteins"
+                            },
+                            {
+                                "title": "Amino Acids",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/amino-acids"
+                            },
+                            {
+                                "title": "Antibiotics",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/antibiotics"
+                            },
+                            {
+                                "title": "Attachment Factors",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/attachment-factors"
+                            },
+                            {
+                                "title": "Bioprocessing Recombinant Supplements",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture/recombinant-supplements"
+                            },
+                            {
+                                "title": "Carbohydrates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/carbohydrates"
+                            },
+                            {
+                                "title": "Cell Dissociation Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/cell-dissociation-reagents"
+                            },
+                            {
+                                "title": "Cell Freezing Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/cell-freezing-reagents"
+                            },
+                            {
+                                "title": "FBS",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/fbs"
+                            },
+                            {
+                                "title": "Growth Factors & Cytokines ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/growth-factors-and-cytokines"
+                            },
+                            {
+                                "title": "Hormones",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/hormones"
+                            },
+                            {
+                                "title": "Human Serum",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/human-serum"
+                            },
+                            {
+                                "title": "(Other) Sera",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/other-sera"
+                            },
+                            {
+                                "title": "Plant Culture Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/plant-culture-reagents"
+                            },
+                            {
+                                "title": "Sera",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/sera"
+                            },
+                            {
+                                "title": "Supplements for Cell Culture",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/supplements"
+                            },
+                            {
+                                "title": "Vitamins",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/vitamins"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Cell Lines & Specialty Cell Culture",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-lines-and-specialty-cell-culture",
+                        "childs": [
+                            {
+                                "title": "Bioprocessing Cell Lines",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture/bioprocessing-cell-lines"
+                            },
+                            {
+                                "title": "Mammalian Cell Lines",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-lines-and-specialty-cell-culture/mammalian-cell-lines"
+                            },
+                            {
+                                "title": "Mouse Embryo Media",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-lines-and-specialty-cell-culture/mouse-embryo-media"
+                            },
+                            {
+                                "title": "Primary Cells",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-lines-and-specialty-cell-culture/primary-cells"
+                            },
+                            {
+                                "title": "Stem Cells",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-lines-and-specialty-cell-culture/stem-cells"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Sterile Lab Media Filtration & Cultureware",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware",
+                        "childs": [
+                            {
+                                "title": "Cell Culture Supplies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/cell-culture-and-cryogenics/cell-culture-supplies"
+                            },
+                            {
+                                "title": "Millex<sup>\u00ae</sup> Syringe Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-syringe-filters/millex-syringe-filters"
+                            },
+                            {
+                                "title": "Millicell<sup>\u00ae</sup> Cell Culture Inserts & Plates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/cell-culture-and-cryogenics/millicell-cell-culture-inserts-and-plates"
+                            },
+                            {
+                                "title": "Millipore<sup>\u00ae</sup> Sterile Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/millipore-sterile-filters"
+                            },
+                            {
+                                "title": "MultiScreen<sup>\u00ae</sup> Filter Plates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/multiscreen-filter-plates"
+                            },
+                            {
+                                "title": "Stericup<sup>\u00ae</sup> Vacuum Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/stericup-vacuum-filtration"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Chemistry & Biochemicals",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals",
+                "childs": [
+                    {
+                        "title": "Amino Acids, Resins & Reagents for Peptide Synthesis",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/amino-acids-resins-and-reagents-for-peptide-synthesis",
+                        "childs": []
+                    },
+                    {
+                        "title": "Biochemicals",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals",
+                        "childs": [
+                            {
+                                "title": "Agarose",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/agarose"
+                            },
+                            {
+                                "title": "Amino Acids",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/amino-acids"
+                            },
+                            {
+                                "title": "Antibiotics",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/antibiotics"
+                            },
+                            {
+                                "title": "Avanti Research\u2122, A Croda Brand",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/avanti-research"
+                            },
+                            {
+                                "title": "Biological Buffers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/biological-buffers"
+                            },
+                            {
+                                "title": "Carbohydrates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/carbohydrates"
+                            },
+                            {
+                                "title": "Chelating & Reducing Agents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/chelating-reducing-agents"
+                            },
+                            {
+                                "title": "Coenzymes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/coenzymes"
+                            },
+                            {
+                                "title": "Detergents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/detergents"
+                            },
+                            {
+                                "title": "Lipids",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/lipids"
+                            },
+                            {
+                                "title": "Glycoconjugates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/glycoconjugates"
+                            },
+                            {
+                                "title": "High-Purity Biochemicals & Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/high-purity-biochemicals-and-reagents"
+                            },
+                            {
+                                "title": "Metabolism Assay Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/metabolism-assay-kits"
+                            },
+                            {
+                                "title": "Metabolite Libraries",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/metabolite-libraries"
+                            },
+                            {
+                                "title": "Natural Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/natural-products"
+                            },
+                            {
+                                "title": "Nucleosides & Nucleotides",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/nucleosides-and-nucleotides"
+                            },
+                            {
+                                "title": "Vitamins",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/vitamins"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Building Blocks",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/building-blocks",
+                        "childs": [
+                            {
+                                "title": "Fluorinated Building Blocks",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/building-blocks/fluorinated-building-blocks"
+                            },
+                            {
+                                "title": "Halogenated Heterocycles",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/building-blocks/halogenated-heterocycles"
+                            },
+                            {
+                                "title": "Heterocyclic Building Blocks",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/building-blocks/heterocyclic-building-blocks"
+                            },
+                            {
+                                "title": "Organic Building Blocks",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/building-blocks/organic-building-blocks"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Catalysts",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts",
+                        "childs": [
+                            {
+                                "title": "Buchwald Catalysts & Ligands",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/buchwald-catalysts-and-ligands"
+                            },
+                            {
+                                "title": "C-H Activation Catalysts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/c-h-activation-catalysts"
+                            },
+                            {
+                                "title": "Chiral Catalysts & Ligands",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/chiral-catalysts-and-ligands"
+                            },
+                            {
+                                "title": "Cross-Coupling Catalysts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/cross-coupling-catalysts"
+                            },
+                            {
+                                "title": "Hydrogenation Catalysts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/hydrogenation-catalysts"
+                            },
+                            {
+                                "title": "Inorganic Catalysts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/inorganic-catalysts"
+                            },
+                            {
+                                "title": "NHC Ligands & Complexes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/nhc-ligands-and-complexes"
+                            },
+                            {
+                                "title": "Olefin Metathesis",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/olefin-metathesis"
+                            },
+                            {
+                                "title": "Organocatalysts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/organocatalysts"
+                            },
+                            {
+                                "title": "Phase-Transfer Catalysts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/phase-transfer-catalysts"
+                            },
+                            {
+                                "title": "Phosphine Ligands",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/phosphine-ligands"
+                            },
+                            {
+                                "title": "Photocatalysts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/photocatalysts"
+                            },
+                            {
+                                "title": "Transition Metal Catalysts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/catalysts/transition-metal-catalysts"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Chemical Biology",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-biology",
+                        "childs": [
+                            {
+                                "title": "Carbohydrates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/carbohydrates"
+                            },
+                            {
+                                "title": "Chemical Biology Tools",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-biology/chemical-biology-tools"
+                            },
+                            {
+                                "title": "Click Chemistry Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-biology/click-chemistry-reagents"
+                            },
+                            {
+                                "title": "Crosslinkers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-biology/crosslinkers"
+                            },
+                            {
+                                "title": "Protein Degrader Building Blocks",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-biology/protein-degrader-building-blocks"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Chemical Synthesis",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis",
+                        "childs": [
+                            {
+                                "title": "Boronic Acids & Derivatives",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/boronic-acids-and-derivatives"
+                            },
+                            {
+                                "title": "C-C Bond Forming Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/c-c-bond-forming-reagents"
+                            },
+                            {
+                                "title": "Chiral Auxiliaries",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/chiral-auxiliaries"
+                            },
+                            {
+                                "title": "Coupling Reagents & Nucleosides",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/coupling-reagents-and-nucleosides"
+                            },
+                            {
+                                "title": "Grignard Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/grignard-reagents"
+                            },
+                            {
+                                "title": "Halogenation Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/halogenation-reagents"
+                            },
+                            {
+                                "title": "Organoaluminum Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/organoaluminum-reagents"
+                            },
+                            {
+                                "title": "Organolithium Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/organolithium-reagents"
+                            },
+                            {
+                                "title": "Organosilicon Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/organosilicon-reagents"
+                            },
+                            {
+                                "title": "Organotin Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/organotin-reagents"
+                            },
+                            {
+                                "title": "Organozinc Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/organozinc-reagents"
+                            },
+                            {
+                                "title": "Oxidation Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/oxidation-reagents"
+                            },
+                            {
+                                "title": "Protection/Deprotection Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/protection-deprotection-reagents"
+                            },
+                            {
+                                "title": "Reducing Agents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/chemical-synthesis/reducing-agents"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Flavors & Fragrances",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/flavors-and-fragrances",
+                        "childs": []
+                    },
+                    {
+                        "title": "Formulation",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation",
+                        "childs": [
+                            {
+                                "title": "Biomolecule Formulation ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/biomolecule-formulation"
+                            },
+                            {
+                                "title": "Granulated Materials",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/granulated-materials"
+                            },
+                            {
+                                "title": "Liquid Formulation ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/liquid-formulation"
+                            },
+                            {
+                                "title": "Protein Stabilizers ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/protein-stabilizers"
+                            },
+                            {
+                                "title": "Semisolid Formulation ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/semisolid-formulation"
+                            },
+                            {
+                                "title": "Solid Formulation ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/solid-formulation"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Lab Chemicals",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals",
+                        "childs": [
+                            {
+                                "title": "Absorbents & Adsorbents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/absorbents-and-adsorbents"
+                            },
+                            {
+                                "title": "Acids",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/acids"
+                            },
+                            {
+                                "title": "Caustic Alkalis & Bases",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/caustic-alkalis-and-bases"
+                            },
+                            {
+                                "title": "Drying Agents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/drying-agents"
+                            },
+                            {
+                                "title": "Filter Aids & Filter Media",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/filter-aids-filter-media"
+                            },
+                            {
+                                "title": "Indicators",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-reagents/indicators"
+                            },
+                            {
+                                "title": "Metals",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/metals"
+                            },
+                            {
+                                "title": "Salts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-chemicals/salts"
+                            },
+                            {
+                                "title": "Solvents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/analytical-chromatography/solvents"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Lab Safety",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety",
+                        "childs": [
+                            {
+                                "title": "Labware Detergents & Cleaners",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety/cleaning-detergents"
+                            },
+                            {
+                                "title": "Safe Handling",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety/safe-handling"
+                            },
+                            {
+                                "title": "Safety Accessories",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety/safety-accessories"
+                            },
+                            {
+                                "title": "Spillage Absorption",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/lab-safety/spillage-absorption"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Stable Isotopes",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/stable-isotopes",
+                        "childs": []
+                    },
+                    {
+                        "title": "Synthesis Enabling Tools",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/synthesis-enabling-tools",
+                        "childs": [
+                            {
+                                "title": "Automated Chemical Synthesis",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/synthesis-enabling-tools/automated-chemical-synthesis"
+                            },
+                            {
+                                "title": "High Throughput Screening",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/synthesis-enabling-tools/high-throughput-screening-platform"
+                            },
+                            {
+                                "title": "Photoreactors",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/synthesis-enabling-tools/photoreactors"
+                            },
+                            {
+                                "title": "Electrosynthesis",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/synthesis-enabling-tools/electrosynthesis-platform"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Clinical & Diagnostics",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics",
+                "childs": [
+                    {
+                        "title": "Blood Typing",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/blood-typing",
+                        "childs": [
+                            {
+                                "title": "Blood Typing Finished Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/blood-typing/blood-typing-finished-reagents"
+                            },
+                            {
+                                "title": "Blood Typing Intermediates For Further Manufacturing Use (FFMU)",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/blood-typing/blood-typing-intermediates"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Cell Marque\u2122 ",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/cell-marque",
+                        "childs": [
+                            {
+                                "title": "Cell Marque&trade; Control Slides",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/cell-marque/cell-marque-control-slides"
+                            },
+                            {
+                                "title": "Cell Marque&trade; Detection Systems & Ancillary Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/cell-marque/cell-marque-detection-systems-and-ancillary-reagents"
+                            },
+                            {
+                                "title": "Cell Marque\u2122 Primary Antibodies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/cell-marque/cell-marque-ihc-antibodies"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Lateral Flow Membranes",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/lateral-flow-membranes",
+                        "childs": []
+                    },
+                    {
+                        "title": "ProClin&trade; Preservatives",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/proclin-preservatives",
+                        "childs": []
+                    },
+                    {
+                        "title": "Tissue Diagnostics",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/tissue-diagnostics",
+                        "childs": [
+                            {
+                                "title": "Bacteriology Stains",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/tissue-diagnostics/bacteriology-stains"
+                            },
+                            {
+                                "title": "Cell Separation Media",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/tissue-diagnostics/cell-separation-media"
+                            },
+                            {
+                                "title": "Cytology Stains",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/tissue-diagnostics/cytology-stains"
+                            },
+                            {
+                                "title": "Dry Dyes & Certified Stains",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/tissue-diagnostics/dry-dyes-and-certified-stains"
+                            },
+                            {
+                                "title": "Hematology Stains",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/tissue-diagnostics/hematology-stains"
+                            },
+                            {
+                                "title": "Histology Stains",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/tissue-diagnostics/histology-stains"
+                            },
+                            {
+                                "title": "Tissue Diagnostics Universal Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/clinical-diagnostics/tissue-diagnostics/tissue-diagnostics-universal-reagents"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Filtration",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration",
+                "childs": [
+                    {
+                        "title": "Concentration Filters",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/concentration-filters",
+                        "childs": [
+                            {
+                                "title": "Amicon<sup>\u00ae</sup> Centrifugals",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/amicon-centrifugals"
+                            },
+                            {
+                                "title": "Centrifugal Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/concentration-filters/centrifugal-filters"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Filter Paper",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/filter-paper",
+                        "childs": []
+                    },
+                    {
+                        "title": "Filtration for Bioprocessing",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/filtration-for-bioprocessing",
+                        "childs": [
+                            {
+                                "title": "Buffer Filtration",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/buffer-filtration"
+                            },
+                            {
+                                "title": "Clarification Filter Holders & Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/clarification-harvest/clarification-filter-holders-and-systems-for-bioprocessing"
+                            },
+                            {
+                                "title": "Filter Housings",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/filter-housings"
+                            },
+                            {
+                                "title": "Final Sterile Filtration & Filling",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/final-sterile-filtration-and-filling"
+                            },
+                            {
+                                "title": "Gas & Vent Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/gas-and-vent-filters"
+                            },
+                            {
+                                "title": "Integrity Testers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/integrity-testers"
+                            },
+                            {
+                                "title": "Media Filtration",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/media-filtration"
+                            },
+                            {
+                                "title": "Prefilters & Bioburden Control",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/prefilters-and-bioburden-control"
+                            },
+                            {
+                                "title": "Sterile Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/sterile-filters"
+                            },
+                            {
+                                "title": "Virus Filter Holders & Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/viral-clearance/virus-filter-holders-and-systems"
+                            },
+                            {
+                                "title": "Virus Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/viral-clearance/virus-filters"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Laboratory Filter Holders",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-holders",
+                        "childs": []
+                    },
+                    {
+                        "title": "Laboratory Filter Membranes",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-membranes",
+                        "childs": [
+                            {
+                                "title": "Filter Membranes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-membranes/filter-membranes"
+                            },
+                            {
+                                "title": " Millipore<sup>\u00ae</sup> Filter Membranes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-membranes/millipore-filter-membranes"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Laboratory Syringe Filters",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-syringe-filters",
+                        "childs": [
+                            {
+                                "title": "Syringe Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-syringe-filters/syringe-filters"
+                            },
+                            {
+                                "title": "Millex<sup>\u00ae</sup> Syringe Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-syringe-filters/millex-syringe-filters"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "MultiScreen<sup>\u00ae</sup> Filter Plates",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/multiscreen-filter-plates",
+                        "childs": []
+                    },
+                    {
+                        "title": "Sterile Laboratory Filter Devices",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/sterile-laboratory-filter-devices",
+                        "childs": [
+                            {
+                                "title": "Millipore<sup>\u00ae</sup> Sterile Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/millipore-sterile-filters"
+                            },
+                            {
+                                "title": "Stericup<sup>\u00ae</sup> Vacuum Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/stericup-vacuum-filtration"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Vacuum Filters",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/vacuum-filters",
+                        "childs": []
+                    }
+                ]
+            },
+            {
+                "title": "Greener Alternative Products",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/greener-alternative-products",
+                "childs": []
+            },
+            {
+                "title": "Industrial Microbiology",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology",
+                "childs": [
+                    {
+                        "title": "Environmental Monitoring & Aseptic Process Simulation",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/viable-air-samplers",
+                        "childs": []
+                    },
+                    {
+                        "title": "Hygiene Monitoring",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/hygiene-monitoring-instruments-samplers-tests-and-accessories",
+                        "childs": []
+                    },
+                    {
+                        "title": "Microbial Culture Media",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/microbial-culture-media",
+                        "childs": []
+                    },
+                    {
+                        "title": "Microbial Culture Media Raw Materials",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/microbial-culture-media-raw-materials",
+                        "childs": []
+                    },
+                    {
+                        "title": "Microbial Filtration",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/microbial-filtration",
+                        "childs": []
+                    },
+                    {
+                        "title": "Microbial Identification Tests & Biochemical Reagents",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/microbial-identification-tests",
+                        "childs": []
+                    },
+                    {
+                        "title": "Microbiology Standards",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/analytical-chemistry/reference-materials/microbiology-standards",
+                        "childs": []
+                    },
+                    {
+                        "title": "Pathogen Screening Kits, Instruments, Disposables",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/pathogen-screening-kits-instuments-and-disposables",
+                        "childs": []
+                    },
+                    {
+                        "title": "Pyrogen Testing",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/pyrogen-testing",
+                        "childs": []
+                    },
+                    {
+                        "title": "Quality Indicator Testing Devices",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/quality-indicator-testing-devices",
+                        "childs": []
+                    },
+                    {
+                        "title": "Sterility Testing Consumables, Media & Instruments",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/industrial-microbiology/sterility-testing-consumables-media-and-filtration",
+                        "childs": []
+                    }
+                ]
+            },
+            {
+                "title": "Lab Automation",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/lab-automation",
+                "childs": [
+                    {
+                        "title": "AAW\u2122 Automated Assay Workstation",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/lab-automation/aaw-automated-assay-workstation",
+                        "childs": []
+                    }
+                ]
+            },
+            {
+                "title": "Labware",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/labware",
+                "childs": [
+                    {
+                        "title": "Cell Culture & Cryogenics",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/cell-culture-and-cryogenics",
+                        "childs": [
+                            {
+                                "title": "Cell Culture Supplies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/cell-culture-and-cryogenics/cell-culture-supplies"
+                            },
+                            {
+                                "title": "Cryo Storage",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/cryo-storage"
+                            },
+                            {
+                                "title": "Millicell<sup>\u00ae</sup> Cell Culture Inserts & Plates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/cell-culture-and-cryogenics/millicell-cell-culture-inserts-and-plates"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Filtration",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/filtration",
+                        "childs": [
+                            {
+                                "title": "Centrifugal Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/concentration-filters/centrifugal-filters"
+                            },
+                            {
+                                "title": "Filter Membranes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-membranes/filter-membranes"
+                            },
+                            {
+                                "title": "Filter Paper",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/filter-paper"
+                            },
+                            {
+                                "title": "Laboratory Filter Holders",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-holders"
+                            },
+                            {
+                                "title": "Syringe Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-syringe-filters/syringe-filters"
+                            },
+                            {
+                                "title": "Vacuum Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/vacuum-filters"
+                            },
+                            {
+                                "title": " Amicon<sup>\u00ae</sup> Centrifugals",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/amicon-centrifugals"
+                            },
+                            {
+                                "title": "Millex<sup>\u00ae</sup> Syringe Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-syringe-filters/millex-syringe-filters"
+                            },
+                            {
+                                "title": "Millipore<sup>\u00ae</sup> Filter Membranes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/filtration/laboratory-filter-membranes/millipore-filter-membranes"
+                            },
+                            {
+                                "title": "Millipore<sup>\u00ae</sup> Sterile Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/millipore-sterile-filters"
+                            },
+                            {
+                                "title": "MultiScreen<sup>\u00ae</sup> Filter Plates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/multiscreen-filter-plates"
+                            },
+                            {
+                                "title": "Stericup<sup>\u00ae</sup> Vacuum Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/stericup-vacuum-filtration"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Glassware",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/glassware",
+                        "childs": []
+                    },
+                    {
+                        "title": "Lab Equipment",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/laboratory-equipment",
+                        "childs": [
+                            {
+                                "title": "Balances",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/laboratory-equipment/laboratory-balances"
+                            },
+                            {
+                                "title": "Centrifugation",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/laboratory-equipment/laboratory-centrifugation"
+                            },
+                            {
+                                "title": "Grinders & Homogenizers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sample-handling/grinders-and-homogenizers"
+                            },
+                            {
+                                "title": "Laboratory Stirring & Mixing",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sample-handling/laboratory-stirring-and-mixing"
+                            },
+                            {
+                                "title": "Refrigerators & Freezers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/laboratory-equipment/refrigerators-freezers"
+                            },
+                            {
+                                "title": "Water Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/water-purification"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Labware Partners",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners",
+                        "childs": [
+                            {
+                                "title": "Benchmark Scientific Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/benchmark-scientific"
+                            },
+                            {
+                                "title": "Brand<sup>\u00ae</sup> Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/brand"
+                            },
+                            {
+                                "title": "Corning<sup>\u00ae</sup> Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/corning"
+                            },
+                            {
+                                "title": "Cytiva\u2122 Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/cytiva"
+                            },
+                            {
+                                "title": "DWK Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/glassware/dwk"
+                            },
+                            {
+                                "title": "Eppendorf<sup>\u00ae</sup> Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/eppendorf"
+                            },
+                            {
+                                "title": "Excel Scientific Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/excel-scientific"
+                            },
+                            {
+                                "title": "Heathrow Scientific<sup>\u00ae</sup> Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/heathrow-scientific"
+                            },
+                            {
+                                "title": "LGC Biosearch\u2122 Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/lgc-biosearch"
+                            },
+                            {
+                                "title": "OHAUS<sup>\u00ae</sup> Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/ohaus"
+                            },
+                            {
+                                "title": "Pop-Bio Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/labware-partners/pop-bio"
+                            },
+                            {
+                                "title": "Roche<sup>\u00ae</sup> Products",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/roche-life-science-products"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Liquid Handling & Dispensing",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/liquid-handling-and-dispensing",
+                        "childs": []
+                    },
+                    {
+                        "title": "Microscope Slides & Chambers",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/microscope-slides-and-chambers",
+                        "childs": []
+                    },
+                    {
+                        "title": "PCR Supplies & Equipment",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/pcr-supplies-and-equipment",
+                        "childs": []
+                    },
+                    {
+                        "title": "Plates",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/plates",
+                        "childs": [
+                            {
+                                "title": "Millicell<sup>\u00ae</sup> Cell Culture Inserts & Plates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/cell-culture-and-cryogenics/millicell-cell-culture-inserts-and-plates"
+                            },
+                            {
+                                "title": "MultiScreen<sup>\u00ae</sup> Filter Plates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/sterile-lab-media-filtration-and-cultureware/multiscreen-filter-plates"
+                            },
+                            {
+                                "title": "MultiScreen<sup>\u00ae</sup> Solid Bottom Plates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/plates/multiscreen-solid-bottom-plates"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Sample Handling",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sample-handling",
+                        "childs": [
+                            {
+                                "title": "Grinders & Homogenizers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sample-handling/grinders-and-homogenizers"
+                            },
+                            {
+                                "title": "Laboratory Containers & Storage",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sample-handling/laboratory-containers-and-storage"
+                            },
+                            {
+                                "title": "Laboratory Labels",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sample-handling/laboratory-labels"
+                            },
+                            {
+                                "title": "Laboratory Sample Collection",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sample-handling/laboratory-sample-collection"
+                            },
+                            {
+                                "title": "Laboratory Stirring & Mixing",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sample-handling/laboratory-stirring-and-mixing"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Sealing Films, Foils, Tapes",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/sealing-films-foils-and-tapes",
+                        "childs": []
+                    },
+                    {
+                        "title": "Septa",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/labware/septa",
+                        "childs": []
+                    }
+                ]
+            },
+            {
+                "title": "Materials Science",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science",
+                "childs": [
+                    {
+                        "title": "Biomedical Materials",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials",
+                        "childs": [
+                            {
+                                "title": "3D Bioprinting",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials/3d-bioprinting"
+                            },
+                            {
+                                "title": "Biomedical Polymers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials/biomedical-polymers"
+                            },
+                            {
+                                "title": "Drug Delivery Formulation Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials/drug-delivery-formulation-kits"
+                            },
+                            {
+                                "title": "Hydrophilic Polymers ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials/hydrophilic-polymers"
+                            },
+                            {
+                                "title": "Hydrophobic Polymers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials/hydrophobic-polymers"
+                            },
+                            {
+                                "title": "Polyethylene Glycol (PEGs  & PEOs)",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials/polyethylene-glycol"
+                            },
+                            {
+                                "title": "Polymeric Microspheres & Nanoparticles ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials/polymeric-microspheres-and-nanoparticles"
+                            },
+                            {
+                                "title": "Polymerization Tools",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/biomedical-materials/polymerization-tools"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Electronic Materials",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials",
+                        "childs": [
+                            {
+                                "title": "Carbon Nanomaterials",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/carbon-nanomaterials"
+                            },
+                            {
+                                "title": "Electronic Chemicals & Etchants",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/electronic-chemicals-and-etchants"
+                            },
+                            {
+                                "title": "Inorganic & Metallic Nanomaterials",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/inorganic-and-metallic-nanomaterials"
+                            },
+                            {
+                                "title": "Liquid Crystals",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/liquid-crystals"
+                            },
+                            {
+                                "title": "OLED & PLED Materials ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/oled-and-pled-materials"
+                            },
+                            {
+                                "title": "OFET & OPV Materials ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/ofet-and-opv-materials"
+                            },
+                            {
+                                "title": "Photonic & Optical Materials ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/photonic-and-optical-materials"
+                            },
+                            {
+                                "title": "Printed Electronic Materials ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/printed-electronic-materials"
+                            },
+                            {
+                                "title": "Self-assembly & Contact Printing ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/self-assembly-and-contact-printing"
+                            },
+                            {
+                                "title": "Silicone Materials ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/silicone-materials"
+                            },
+                            {
+                                "title": "Specialty & Smart Polymers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/specialty-and-smart-polymers"
+                            },
+                            {
+                                "title": "Substrates & Prefab Electronic Components",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/electronic-materials/substrates-and-prefab-electronic-components"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Energy Materials",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials",
+                        "childs": [
+                            {
+                                "title": "Battery Materials ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/battery-materials"
+                            },
+                            {
+                                "title": "Chalcogenides",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/chalcogenides"
+                            },
+                            {
+                                "title": "Fuel Cell Membranes & Materials",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/fuel-cell-membranes-and-materials"
+                            },
+                            {
+                                "title": "High-Purity Metals & Alloys",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/high-purity-metals-and-alloys"
+                            },
+                            {
+                                "title": "High-Purity Salts",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/high-purity-salts"
+                            },
+                            {
+                                "title": "Oxides & Ceramics",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/oxides-and-ceramics"
+                            },
+                            {
+                                "title": "Quantum Dots",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/quantum-dots"
+                            },
+                            {
+                                "title": "Solar Energy Materials ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/solar-energy-materials"
+                            },
+                            {
+                                "title": "Solution & Vapor Deposition Precursors ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/materials-science/energy-materials/solution-and-vapor-deposition-precursors"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Molecular Biology & Functional Genomics",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics",
+                "childs": [
+                    {
+                        "title": "Cloning & Expression",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/cloning-and-expression",
+                        "childs": [
+                            {
+                                "title": "Molecular Cloning & Protein Expression",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/cloning-and-expression/molecular-cloning-and-protein-expression"
+                            },
+                            {
+                                "title": "Transfection",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/cloning-and-expression/transfection"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Epigenetics",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/epigenetics",
+                        "childs": []
+                    },
+                    {
+                        "title": "Gene Editing & Functional Genomics",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/gene-editing-and-functional-genomics",
+                        "childs": [
+                            {
+                                "title": "CRISPR & Gene Editing",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/gene-editing-and-functional-genomics/crispr-gene-editing"
+                            },
+                            {
+                                "title": "Genetic Screening",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/gene-editing-and-functional-genomics/genetic-screening"
+                            },
+                            {
+                                "title": "RNAi Libraries",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/gene-editing-and-functional-genomics/rnai-libraries"
+                            },
+                            {
+                                "title": "RNAi Single Clones",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/gene-editing-and-functional-genomics/rnai-single-clones"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Microbiome",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/microbiome",
+                        "childs": []
+                    },
+                    {
+                        "title": "NGS Library Preparation",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/ngs-library-prep",
+                        "childs": []
+                    },
+                    {
+                        "title": "Nucleic Acid Electrophoresis & Hybridization",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/nucleic-acid-electrophoresis-and-hybridization",
+                        "childs": [
+                            {
+                                "title": "Nucleic Acid Electrophoresis, Transfer & Quantitation",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/nucleic-acid-electrophoresis-and-hybridization/nucleic-acid-electrophoresis-transfer-and-quantitation"
+                            },
+                            {
+                                "title": "Nucleic Acid Labeling",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/nucleic-acid-electrophoresis-and-hybridization/nucleic-acid-labeling"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Nucleic Acid Purification",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/nucleic-acid-purification",
+                        "childs": [
+                            {
+                                "title": "gDNA Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/nucleic-acid-purification/gdna-purification"
+                            },
+                            {
+                                "title": "Plasmid DNA Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/nucleic-acid-purification/plasmid-dna-purification"
+                            },
+                            {
+                                "title": "Reaction Clean-Up",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/nucleic-acid-purification/reaction-clean-up"
+                            },
+                            {
+                                "title": "RNA Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/nucleic-acid-purification/rna-purification"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Oligos, qPCR Probes & Peptides",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/oligos-and-qpcr-probes",
+                        "childs": [
+                            {
+                                "title": "Custom & Predesigned DNA Oligos and qPCR Probes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/oligos-and-qpcr-probes/custom-predesigned-dna-oligos-and-qpcr-probes"
+                            },
+                            {
+                                "title": "Custom & Predesigned RNA Oligos, siRNA Duplexes and Controls",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/oligos-and-qpcr-probes/custom-predesigned-rna-oligos-sirna-duplexes-controls"
+                            },
+                            {
+                                "title": "Custom Peptides",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/oligos-and-qpcr-probes/custom-peptides"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "PCR & Amplification",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/pcr-and-amplification",
+                        "childs": [
+                            {
+                                "title": "Kapa Biosystems PCR Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/pcr-and-amplification/kapa-biosystems-pcr-reagents"
+                            },
+                            {
+                                "title": "PCR Reagent & Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/pcr-and-amplification/pcr-reagents-and-kits"
+                            },
+                            {
+                                "title": "PCR Supplies & Equipment",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/labware/pcr-supplies-and-equipment"
+                            },
+                            {
+                                "title": "Whole Genome Amplification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/pcr-and-amplification/whole-genome-amplification"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Roche<sup>\u00ae</sup> Life Science Products",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/molecular-biology-and-functional-genomics/roche-life-science-products",
+                        "childs": []
+                    }
+                ]
+            },
+            {
+                "title": "mAbs Development & Manufacturing",
+                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies",
+                "childs": [
+                    {
+                        "title": "Antibody Drug Discovery",
+                        "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/antibody-drug-discovery",
+                        "childs": [
+                            {
+                                "title": "Lead Selection & Optimization",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/antibody-drug-discovery/lead-discovery"
+                            },
+                            {
+                                "title": "Preclinical Development",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/antibody-drug-discovery/preclinical-development"
+                            },
+                            {
+                                "title": "Target Discovery",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/antibody-drug-discovery/target-discovery"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Characterization & Quality Control",
+                        "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/characterization-and-quality-control",
+                        "childs": [
+                            {
+                                "title": "Aggregate Analysis",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/characterization-and-quality-control/aggregate-analysis"
+                            },
+                            {
+                                "title": "Intact Mass Analysis",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/characterization-and-quality-control/intact-mass-analysis"
+                            },
+                            {
+                                "title": "Peptide Mapping",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/characterization-and-quality-control/peptide-mapping"
+                            },
+                            {
+                                "title": "Post-Translational Modification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/characterization-and-quality-control/post-translational-modification-analysis"
+                            },
+                            {
+                                "title": "Titer Determination",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/characterization-and-quality-control/titer-determination"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Process Development, Manufacturing, Formulation & Final Fill",
+                        "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/process-development-manufacturing",
+                        "childs": [
+                            {
+                                "title": "Downstream Processing (DSP)",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/process-development-manufacturing/downstream-processing-mabs"
+                            },
+                            {
+                                "title": "Formulation & Final Fill",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/process-development-manufacturing/formulation-final-fill-mabs"
+                            },
+                            {
+                                "title": "Upstream Processing (USP)",
+                                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/monoclonal-antibodies/process-development-manufacturing/upstream-processing-mabs"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "mRNA Development & Manufacturing",
+                "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/mrna-development-manufacturing",
+                "childs": [
+                    {
+                        "title": "mRNA Analytical & Quality Control",
+                        "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/mrna-development-manufacturing/mrna-analytical-quality-control",
+                        "childs": []
+                    },
+                    {
+                        "title": "mRNA Development",
+                        "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/mrna-development-manufacturing/mrna-development",
+                        "childs": []
+                    },
+                    {
+                        "title": "mRNA Manufacturing & Formulation",
+                        "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/mrna-development-manufacturing/mrna-manufacturing-formulation",
+                        "childs": []
+                    },
+                    {
+                        "title": "mRNA Research",
+                        "url": "https://www.sigmaaldrich.com/GB/en/integrated-offerings/mrna-development-manufacturing/mrna-research",
+                        "childs": []
+                    }
+                ]
+            },
+            {
+                "title": "Pharma & Biopharma Manufacturing",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing",
+                "childs": [
+                    {
+                        "title": "Active Pharmaceutical Ingredients",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/active-pharmaceutical-ingredients",
+                        "childs": [
+                            {
+                                "title": "API Processing Chemicals",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/active-pharmaceutical-ingredients/api-processing-chemicals"
+                            },
+                            {
+                                "title": "Folates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/active-pharmaceutical-ingredients/folates"
+                            },
+                            {
+                                "title": "Portfolio APIs",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/active-pharmaceutical-ingredients/portfolio-apis"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Bioprocessing & Formulation Raw Materials",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials",
+                        "childs": [
+                            {
+                                "title": "Bioprocessing Liquid Cell Culture Media & Buffers ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/liquid-cell-culture-media-buffers"
+                            },
+                            {
+                                "title": "Buffers & pH Adjusters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/buffers-and-ph-adjusters"
+                            },
+                            {
+                                "title": "Cleaning in Place",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/cleaning-in-place"
+                            },
+                            {
+                                "title": "Detergents for Biopharma Applications",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/detergents"
+                            },
+                            {
+                                "title": "Downstream Process & Formulation Chemicals ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/downstream-process-formulation-chemicals"
+                            },
+                            {
+                                "title": "Endonuclease",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/endonuclease"
+                            },
+                            {
+                                "title": "High-Quality Chemicals for mRNA Manufacturing",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/high-quality-chemicals-for-mrna-manufacturing"
+                            },
+                            {
+                                "title": "Upstream Process Chemicals",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/upstream-process-chemicals"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Bioprocessing Cell Culture",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture",
+                        "childs": [
+                            {
+                                "title": "Bioprocessing Cell Culture Media",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture/bioprocessing-cell-culture-media"
+                            },
+                            {
+                                "title": "Bioprocessing Cell Lines",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture/bioprocessing-cell-lines"
+                            },
+                            {
+                                "title": "Bioprocessing Liquid Cell Culture Media & Buffers ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-formulation-raw-materials/liquid-cell-culture-media-buffers"
+                            },
+                            {
+                                "title": "Bioprocessing Recombinant Supplements",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture/recombinant-supplements"
+                            },
+                            {
+                                "title": "Bulk Powder Transfer Bags",
+                                "url": "https://www.sigmaaldrich.com/GB/en/services/custom-products/bulk-powder-transfer-bags"
+                            },
+                            {
+                                "title": "Cell Retention",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture/cell-retention"
+                            },
+                            {
+                                "title": "Custom GMP Cell Culture Media ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/services/custom-products/custom-gmp-cell-culture-products"
+                            },
+                            {
+                                "title": "Media Filtration",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/media-filtration"
+                            },
+                            {
+                                "title": "Viral Vector Upstream Platforms",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-cell-culture/viral-vector-upstream-platforms"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Bioprocessing Systems",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/bioprocessing-systems",
+                        "childs": [
+                            {
+                                "title": "Chromatography Columns for Bioprocessing",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/chromatography-columns"
+                            },
+                            {
+                                "title": "Chromatography Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/chromatography-systems"
+                            },
+                            {
+                                "title": "Clarification Filter Holders & Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/clarification-harvest/clarification-filter-holders-and-systems-for-bioprocessing"
+                            },
+                            {
+                                "title": "Integrity Testers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/integrity-testers"
+                            },
+                            {
+                                "title": "Single-Use Mixers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/single-use-mixers"
+                            },
+                            {
+                                "title": "Stainless Steel Connectors, Valves & Mixers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/fluid-management/stainless-steel-connectors-valves-mixers"
+                            },
+                            {
+                                "title": "Tangential Flow Filtration Holders & Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/ultrafiltration-diafiltration/tangential-flow-holders-systems"
+                            },
+                            {
+                                "title": "Virus Filter Holders & Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/viral-clearance/virus-filter-holders-and-systems"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Buffer & Media Prep",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep",
+                        "childs": [
+                            {
+                                "title": "Buffers & pH Adjusters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/buffers-and-ph-adjusters"
+                            },
+                            {
+                                "title": "Buffer Filtration",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/buffer-filtration"
+                            },
+                            {
+                                "title": "Media Filtration",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/media-filtration"
+                            },
+                            {
+                                "title": "Single-Use Mixers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/single-use-mixers"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Chromatography",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing",
+                        "childs": [
+                            {
+                                "title": "Affinity Chromatography Resins ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/affinity-resins"
+                            },
+                            {
+                                "title": "Chromatography Columns for Bioprocessing",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/chromatography-columns"
+                            },
+                            {
+                                "title": "Chromatography Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/chromatography-systems"
+                            },
+                            {
+                                "title": "Ion Exchange Chromatography Resins",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/ion-exchange-chromatography"
+                            },
+                            {
+                                "title": "Membrane Chromatography ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/membrane-chromatography"
+                            },
+                            {
+                                "title": "Reverse Phase/Normal Phase Chromatography Resins ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/reverse-normal-phase-chromatography"
+                            },
+                            {
+                                "title": "Size Exclusion Chromatography Resins ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/chromatography-bioprocessing/size-exclusion-chromatography"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Clarification & Harvest",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/clarification-harvest",
+                        "childs": [
+                            {
+                                "title": "Clarification Depth Filters & Pretreatment Solutions",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/clarification-harvest/clarification-depth-filters-pretreatment-solutions"
+                            },
+                            {
+                                "title": "Clarification Filter Holders & Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/clarification-harvest/clarification-filter-holders-and-systems-for-bioprocessing"
+                            },
+                            {
+                                "title": "Clarification Prefilters ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/clarification-harvest/clarification-prefilters"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Fluid Management",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/fluid-management",
+                        "childs": [
+                            {
+                                "title": "Connection/Disconnection for Bioprocessing",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/fluid-management/connection-disconnection-for-bioprocessing"
+                            },
+                            {
+                                "title": "Fluid Transport & Storage",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/fluid-management/fluid-transport-and-storage"
+                            },
+                            {
+                                "title": "Single-Use Assemblies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/fluid-management/single-use-assemblies"
+                            },
+                            {
+                                "title": "Single-Use Mixers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/single-use-mixers"
+                            },
+                            {
+                                "title": "Stainless Steel Connectors, Valves & Mixers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/fluid-management/stainless-steel-connectors-valves-mixers"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Formulation",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation",
+                        "childs": [
+                            {
+                                "title": "Activated & Functionalized PEGs",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/activated-functionalized-pegs"
+                            },
+                            {
+                                "title": "Biomolecule Formulation ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/biomolecule-formulation"
+                            },
+                            {
+                                "title": "Granulated Materials",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/granulated-materials"
+                            },
+                            {
+                                "title": "Injectables & Parenteral Formulations",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/injectables-parenteral-formulations"
+                            },
+                            {
+                                "title": "Liquid Formulation ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/liquid-formulation"
+                            },
+                            {
+                                "title": "Protein Stabilizers ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/protein-stabilizers"
+                            },
+                            {
+                                "title": "Semisolid Formulation ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/semisolid-formulation"
+                            },
+                            {
+                                "title": "Solid Formulation  ",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/solid-formulation"
+                            },
+                            {
+                                "title": "Synthetic Lipids",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/synthetic-lipids"
+                            },
+                            {
+                                "title": "Viscosity Reduction Platform",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/formulation/viscosity-reduction-platform"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Sterile & Aseptic Sampling Solutions",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-and-aseptic-sampling",
+                        "childs": [
+                            {
+                                "title": "Sterile Process Sampling",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-and-aseptic-sampling/manual-sterile-sampling"
+                            },
+                            {
+                                "title": "Sampling with MAST<sup>\u00ae</sup> Autosampling Solution",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-and-aseptic-sampling/automated-aseptic-sampling"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Sterile Filtration & Bioburden Control",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control",
+                        "childs": [
+                            {
+                                "title": "Buffer Filtration",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/buffer-filtration"
+                            },
+                            {
+                                "title": "Filter Housings",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/filter-housings"
+                            },
+                            {
+                                "title": "Final Sterile Filtration & Filling",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/final-sterile-filtration-and-filling"
+                            },
+                            {
+                                "title": "Gas & Vent Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/gas-and-vent-filters"
+                            },
+                            {
+                                "title": "Integrity Testers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/integrity-testers"
+                            },
+                            {
+                                "title": "Media Filtration",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/buffer-media-prep/media-filtration"
+                            },
+                            {
+                                "title": "Prefilters & Bioburden Control",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/prefilters-and-bioburden-control"
+                            },
+                            {
+                                "title": "Sterile Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/sterile-filters"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Ultrafiltration & Diafiltration",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/ultrafiltration-diafiltration",
+                        "childs": [
+                            {
+                                "title": "Tangential Flow Filtration Devices",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/ultrafiltration-diafiltration/filtration-devices"
+                            },
+                            {
+                                "title": "Tangential Flow Filtration Holders & Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/ultrafiltration-diafiltration/tangential-flow-holders-systems"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Viral Clearance",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/viral-clearance",
+                        "childs": [
+                            {
+                                "title": "Integrity Testers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/sterile-filtration-and-bioburden-control/integrity-testers"
+                            },
+                            {
+                                "title": "Virus Filter Holders & Systems",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/viral-clearance/virus-filter-holders-and-systems"
+                            },
+                            {
+                                "title": "Virus Filters",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/viral-clearance/virus-filters"
+                            },
+                            {
+                                "title": "Virus Inactivation",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/pharma-and-biopharma-manufacturing/viral-clearance/virus-inactivation"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Protein Biology",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology",
+                "childs": [
+                    {
+                        "title": "Antibodies",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/antibodies",
+                        "childs": [
+                            {
+                                "title": "Enhanced Validation Antibodies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/antibodies/enhanced-validation-ab"
+                            },
+                            {
+                                "title": "Flow Cytometry Antibodies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/antibodies/flow-cytometry-antibodies"
+                            },
+                            {
+                                "title": "Prestige Antibodies<sup>\u00ae</sup>",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/antibodies/prestige-antibodies"
+                            },
+                            {
+                                "title": "Primary Antibodies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/antibodies/primary-antibodies"
+                            },
+                            {
+                                "title": "Secondary Antibodies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/antibodies/secondary-antibodies"
+                            },
+                            {
+                                "title": "Small Pack Antibodies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/antibodies/small-pack-antibodies"
+                            },
+                            {
+                                "title": "ZooMAb<sup>\u00ae</sup> Recombinant Antibodies",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/antibodies/zoomab-antibodies"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Bioactive Small Molecules",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/bioactive-small-molecules",
+                        "childs": [
+                            {
+                                "title": "Structural Genomics Consortium",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/bioactive-small-molecules/structural-genomics-consortium"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Duolink<sup>\u00ae</sup> PLA - Protein Interaction Technology",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/duolink-proximity-ligation-assay",
+                        "childs": []
+                    },
+                    {
+                        "title": "Immunoassay Platform Solutions",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/immunoassay-platform-solutions",
+                        "childs": [
+                            {
+                                "title": "ELISA Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/immunoassay-platform-solutions/elisa-kits"
+                            },
+                            {
+                                "title": "MILLIPLEX<sup>\u00ae</sup> Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/immunoassay-platform-solutions/milliplex-multiplex-assays-for-luminex-technology"
+                            },
+                            {
+                                "title": "SMC<sup>\u2122</sup> Technology",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/immunoassay-platform-solutions/single-molecule-counting-technology"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Protein Electrophoresis & Western Blotting",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting",
+                        "childs": [
+                            {
+                                "title": "Electrophoresis & Transfer Equipment",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting/electrophoresis-and-transfer-equipment"
+                            },
+                            {
+                                "title": "Transfer Membranes & Kits",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting/transfer-membranes-and-kits"
+                            },
+                            {
+                                "title": "Immunodetection Reagents & Substrates",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting/immunodetection-reagents-and-substrates"
+                            },
+                            {
+                                "title": "Membrane Immunodetection Devices",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting/membrane-immunodetection-devices"
+                            },
+                            {
+                                "title": "Protein Electrophoresis Gels & Buffers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting/protein-electrophoresis-gels-and-buffers"
+                            },
+                            {
+                                "title": "Protein Electrophoresis Gel Stains",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting/protein-electrophoresis-gel-stains"
+                            },
+                            {
+                                "title": "Protein Markers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting/protein-markers"
+                            },
+                            {
+                                "title": "Transfer Buffers & Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-electrophoresis-and-western-blotting/transfer-buffers-and-reagents"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Proteins & Enzymes",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/proteins-and-enzymes",
+                        "childs": [
+                            {
+                                "title": "Albumins & Transport Proteins",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/cell-culture-and-analysis/cell-culture-supplements-and-reagents/albumins-and-transport-proteins"
+                            },
+                            {
+                                "title": "Coenzymes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/chemistry-and-biochemicals/biochemicals/coenzymes"
+                            },
+                            {
+                                "title": "Detection Substrates & Enzymes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/proteins-and-enzymes/detection-substrates-and-enzymes"
+                            },
+                            {
+                                "title": "Drug Analysis Enzymes",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/proteins-and-enzymes/drug-analysis-enzymes"
+                            },
+                            {
+                                "title": "Glycobiology Profiling Tools",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/proteins-and-enzymes/glycosidases"
+                            },
+                            {
+                                "title": "Nucleases",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/proteins-and-enzymes/nucleases"
+                            },
+                            {
+                                "title": "Proteases",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/proteins-and-enzymes/proteases"
+                            },
+                            {
+                                "title": "Tissue Dissociation",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/proteins-and-enzymes/tissue-dissociation"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Protein Mass Spectrometry",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-mass-spectrometry",
+                        "childs": []
+                    },
+                    {
+                        "title": "Protein Purification Chromatography",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-purification-chromatography",
+                        "childs": [
+                            {
+                                "title": "Antibody Protein Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/antibody-protein-purification"
+                            },
+                            {
+                                "title": "Biotinylated Protein Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/biotinylated-protein-purification"
+                            },
+                            {
+                                "title": "FLAG<sup>\u00ae</sup> Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/flag-purification"
+                            },
+                            {
+                                "title": "Recombinant/Fusion Tag Protein Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/recombinant-fusion-tag-protein-purification"
+                            }
+                        ]
+                    },
+                    {
+                        "title": "Protein Sample Prep",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep",
+                        "childs": [
+                            {
+                                "title": "Amicon<sup>\u00ae</sup> Centrifugals",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/amicon-centrifugals"
+                            },
+                            {
+                                "title": "Antibody Protein Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/antibody-protein-purification"
+                            },
+                            {
+                                "title": "Biotinylated Protein Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/biotinylated-protein-purification"
+                            },
+                            {
+                                "title": "FLAG<sup>\u00ae</sup> Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/flag-purification"
+                            },
+                            {
+                                "title": "Inhibitor Cocktails",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/inhibitor-cocktails"
+                            },
+                            {
+                                "title": "Laboratory Concentration Devices",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/laboratory-concentration-devices"
+                            },
+                            {
+                                "title": "Laboratory Dialysis & Diafiltration Devices",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/laboratory-dialysis-and-diafiltration-devices"
+                            },
+                            {
+                                "title": "Recombinant/Fusion Tag Protein Purification",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/recombinant-fusion-tag-protein-purification"
+                            },
+                            {
+                                "title": "Subcellular Fractionation Reagents",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/subcellular-fractionation-reagents"
+                            },
+                            {
+                                "title": "Whole Cell Lysis Reagents & Enhancers",
+                                "url": "https://www.sigmaaldrich.com/GB/en/products/protein-biology/protein-sample-prep/whole-cell-lysis-reagents-and-enhancers"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "title": "Water Purification",
+                "url": "https://www.sigmaaldrich.com/GB/en/products/water-purification",
+                "childs": [
+                    {
+                        "title": "Milli-Q<sup>\u00ae</sup> Benchtop Water Purification Systems",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/water-purification/milli-q-benchtop-water-purification-systems",
+                        "childs": []
+                    },
+                    {
+                        "title": "Milli-Q<sup>\u00ae</sup> High-Flow Water Purification Systems",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/water-purification/milli-q-high-flow-water-purification-systems",
+                        "childs": []
+                    },
+                    {
+                        "title": "Milli-Q<sup>\u00ae</sup> Clinical Water Purification Systems",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/water-purification/milli-q-clinical-water-purification-systems",
+                        "childs": []
+                    },
+                    {
+                        "title": "Milli-Q<sup>\u00ae</sup> Consumables",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/water-purification/milli-q-consumables",
+                        "childs": []
+                    },
+                    {
+                        "title": "Milli-Q<sup>\u00ae</sup> Accessories",
+                        "url": "https://www.sigmaaldrich.com/GB/en/products/water-purification/milli-q-accessories",
+                        "childs": []
+                    }
+                ]
+            }
+        ]
+    }
+]
